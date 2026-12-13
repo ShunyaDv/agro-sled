@@ -1,4 +1,4 @@
-param(
+﻿param(
     [switch]$CreateOrganizer,
     [ValidateRange(1024, 65535)][int]$WebPort = 5173,
     [ValidateRange(1024, 65535)][int]$ApiPort = 8000
