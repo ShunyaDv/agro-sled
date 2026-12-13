@@ -1,0 +1,9 @@
+.venv/
+.deps/
+.env
+*.sqlite3
+__pycache__/
+*.pyc
+node_modules/
+dist/
+staticfiles/
