@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="640" viewBox="0 0 1380 640" role="img"><title>DFD-1 · Обработка данных квеста</title><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4L0 8z" fill="#466550"/></marker></defs><rect width="100%" height="100%" fill="#fafaf3"/>
+<text x="38" y="42" text-anchor="start" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#19362a"><tspan x="38" dy="0">DFD-1 · Обработка данных квеста</tspan></text>
+<text x="38" y="69" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#19362a"><tspan x="38" dy="0">Три процесса, три логических хранилища и потоки внешних участников</tspan></text>
+<rect x="36" y="212" width="162" height="63" rx="0" fill="#f0f1e2" stroke="#467057" stroke-width="1.5"/>
+<text x="117" y="239" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="500" fill="#19362a"><tspan x="117" dy="0">Капитан /</tspan><tspan x="117" dy="19">посетитель</tspan></text>
+<rect x="1191" y="212" width="150" height="63" rx="0" fill="#f0f1e2" stroke="#467057" stroke-width="1.5"/>
+<text x="1266" y="248.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="500" fill="#19362a"><tspan x="1266" dy="0">Организатор</tspan></text>
+<rect x="359" y="145" width="250" height="61" rx="28" fill="#dce9c7" stroke="#467057" stroke-width="1.5"/>
+<text x="484" y="180.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="500" fill="#19362a"><tspan x="484" dy="0">1. Учесть прохождение</tspan></text>
+<rect x="359" y="328" width="250" height="61" rx="28" fill="#dce9c7" stroke="#467057" stroke-width="1.5"/>
+<text x="484" y="363.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="500" fill="#19362a"><tspan x="484" dy="0">2. Выдать маршрут и рейтинг</tspan></text>
+<rect x="846" y="145" width="210" height="61" rx="28" fill="#dce9c7" stroke="#467057" stroke-width="1.5"/>
+<text x="951" y="180.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="500" fill="#19362a"><tspan x="951" dy="0">3. Управлять каталогом</tspan></text>
+<rect x="367" y="493" width="235" height="54" rx="0" fill="#f1f3e7" stroke="#467057" stroke-width="1.5"/>
+<text x="484.5" y="525" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="500" fill="#19362a"><tspan x="484.5" dy="0">D1. Пользователи и команды</tspan></text>
+<rect x="696" y="493" width="202" height="54" rx="0" fill="#f1f3e7" stroke="#467057" stroke-width="1.5"/>
+<text x="797" y="525" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="500" fill="#19362a"><tspan x="797" dy="0">D2. Каталог маршрутов</tspan></text>
+<rect x="970" y="493" width="325" height="54" rx="0" fill="#f1f3e7" stroke="#467057" stroke-width="1.5"/>
+<text x="1132.5" y="525" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="500" fill="#19362a"><tspan x="1132.5" dy="0">D3. Прохождения и записи точек</tspan></text>
+<path d="M198 226H247V161H359" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="278" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a" paint-order="stroke" stroke="#fafaf3" stroke-width="4" stroke-linejoin="round"><tspan x="278" dy="0">Сессия, старт, QR, ответ</tspan></text>
+<path d="M359 191H279V246H198" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="281" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a" paint-order="stroke" stroke="#fafaf3" stroke-width="4" stroke-linejoin="round"><tspan x="281" dy="0">Сессия, прогресс, итог</tspan></text>
+<path d="M124 275V344H359" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="231" y="329" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a" paint-order="stroke" stroke="#fafaf3" stroke-width="4" stroke-linejoin="round"><tspan x="231" dy="0">Запросы маршрута и рейтинга</tspan></text>
+<path d="M359 373H103V275" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="217" y="396" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a" paint-order="stroke" stroke="#fafaf3" stroke-width="4" stroke-linejoin="round"><tspan x="217" dy="0">Маршрут и рейтинг</tspan></text>
+<path d="M1191 227H1141V161H1056" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="1151" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a" paint-order="stroke" stroke="#fafaf3" stroke-width="4" stroke-linejoin="round"><tspan x="1151" dy="0">Правки каталога, запрос карточки и журнала</tspan></text>
+<path d="M1056 188H1115V250H1191" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="1205" y="191" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a" paint-order="stroke" stroke="#fafaf3" stroke-width="4" stroke-linejoin="round"><tspan x="1205" dy="0">Каталог, QR-карточка, журнал</tspan></text>
+<path d="M446 206V280H659V468H477V493" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="520" y="267" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a" paint-order="stroke" stroke="#fafaf3" stroke-width="4" stroke-linejoin="round"><tspan x="520" dy="0">Учётная запись команды</tspan></text>
+<path d="M509 493V480H677V256H485V206" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="556" y="247" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a" paint-order="stroke" stroke="#fafaf3" stroke-width="4" stroke-linejoin="round"><tspan x="556" dy="0">Капитан и команда</tspan></text>
+<path d="M772 493V236H609" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="714" y="223" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a" paint-order="stroke" stroke="#fafaf3" stroke-width="4" stroke-linejoin="round"><tspan x="714" dy="0">Маршрут и задания</tspan></text>
+<path d="M696 520H652V362H609" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="773" y="441" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a" paint-order="stroke" stroke="#fafaf3" stroke-width="4" stroke-linejoin="round"><tspan x="773" dy="0">Опубликованный каталог</tspan></text>
+<path d="M970 510H934V313H609V343" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="843" y="299" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a" paint-order="stroke" stroke="#fafaf3" stroke-width="4" stroke-linejoin="round"><tspan x="843" dy="0">Итоги</tspan></text>
+<path d="M609 174H793V434H1096V493" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="1030" y="421" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a" paint-order="stroke" stroke="#fafaf3" stroke-width="4" stroke-linejoin="round"><tspan x="1030" dy="0">Старт, снимок и ответ</tspan></text>
+<path d="M980 493V455H813V198H609" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="865" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a" paint-order="stroke" stroke="#fafaf3" stroke-width="4" stroke-linejoin="round"><tspan x="865" dy="0">Прогресс</tspan></text>
+<path d="M938 206V279H838V493" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="941" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a" paint-order="stroke" stroke="#fafaf3" stroke-width="4" stroke-linejoin="round"><tspan x="941" dy="0">Изменения каталога</tspan></text>
+<path d="M898 520H919V290H961V206" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="985" y="318" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a" paint-order="stroke" stroke="#fafaf3" stroke-width="4" stroke-linejoin="round"><tspan x="985" dy="0">Данные каталога</tspan></text>
+<path d="M1135 493V331H998V206" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="1089" y="316" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a" paint-order="stroke" stroke="#fafaf3" stroke-width="4" stroke-linejoin="round"><tspan x="1089" dy="0">Журнал</tspan></text>
+</svg>

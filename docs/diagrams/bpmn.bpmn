@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_AgroSled" targetNamespace="urn:agro-sled:quest">
+  <bpmn:collaboration id="Collaboration"><bpmn:participant id="Participant" name="АгроСлед" processRef="Quest"/></bpmn:collaboration>
+  <bpmn:process id="Quest" name="Командное прохождение" isExecutable="false">
+    <bpmn:laneSet id="Lanes">
+      <bpmn:lane id="Lane0" name="Капитан"><bpmn:flowNodeRef>Start</bpmn:flowNodeRef><bpmn:flowNodeRef>Begin</bpmn:flowNodeRef><bpmn:flowNodeRef>Scan</bpmn:flowNodeRef><bpmn:flowNodeRef>Choose</bpmn:flowNodeRef></bpmn:lane>
+      <bpmn:lane id="Lane1" name="Веб-приложение"><bpmn:flowNodeRef>Validate</bpmn:flowNodeRef><bpmn:flowNodeRef>Valid</bpmn:flowNodeRef><bpmn:flowNodeRef>Reject</bpmn:flowNodeRef><bpmn:flowNodeRef>Save</bpmn:flowNodeRef><bpmn:flowNodeRef>Final</bpmn:flowNodeRef><bpmn:flowNodeRef>Finish</bpmn:flowNodeRef><bpmn:flowNodeRef>End</bpmn:flowNodeRef></bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="Start" name="Старт"><bpmn:outgoing>Flow0</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:userTask id="Begin" name="Запустить маршрут"><bpmn:incoming>Flow0</bpmn:incoming><bpmn:outgoing>Flow1</bpmn:outgoing></bpmn:userTask>
+    <bpmn:userTask id="Scan" name="Считать QR-код"><bpmn:incoming>Flow1</bpmn:incoming><bpmn:incoming>Flow6</bpmn:incoming><bpmn:incoming>Flow9</bpmn:incoming><bpmn:outgoing>Flow2</bpmn:outgoing></bpmn:userTask>
+    <bpmn:userTask id="Choose" name="Выбрать и отправить ответ"><bpmn:incoming>Flow4</bpmn:incoming><bpmn:outgoing>Flow7</bpmn:outgoing></bpmn:userTask>
+    <bpmn:serviceTask id="Validate" name="Проверить порядок и QR-код"><bpmn:incoming>Flow2</bpmn:incoming><bpmn:outgoing>Flow3</bpmn:outgoing></bpmn:serviceTask>
+    <bpmn:exclusiveGateway id="Valid" name="Код текущей точки?"><bpmn:incoming>Flow3</bpmn:incoming><bpmn:outgoing>Flow4</bpmn:outgoing><bpmn:outgoing>Flow5</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:serviceTask id="Reject" name="Показать причину отказа"><bpmn:incoming>Flow5</bpmn:incoming><bpmn:outgoing>Flow6</bpmn:outgoing></bpmn:serviceTask>
+    <bpmn:serviceTask id="Save" name="Сохранить ответ и начислить баллы"><bpmn:incoming>Flow7</bpmn:incoming><bpmn:outgoing>Flow8</bpmn:outgoing></bpmn:serviceTask>
+    <bpmn:exclusiveGateway id="Final" name="Последняя точка?"><bpmn:incoming>Flow8</bpmn:incoming><bpmn:outgoing>Flow9</bpmn:outgoing><bpmn:outgoing>Flow10</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:serviceTask id="Finish" name="Зафиксировать финиш и показать итог"><bpmn:incoming>Flow10</bpmn:incoming><bpmn:outgoing>Flow11</bpmn:outgoing></bpmn:serviceTask>
+    <bpmn:endEvent id="End" name="Финиш"><bpmn:incoming>Flow11</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow0" sourceRef="Start" targetRef="Begin"/>
+    <bpmn:sequenceFlow id="Flow1" sourceRef="Begin" targetRef="Scan"/>
+    <bpmn:sequenceFlow id="Flow2" sourceRef="Scan" targetRef="Validate"/>
+    <bpmn:sequenceFlow id="Flow3" sourceRef="Validate" targetRef="Valid"/>
+    <bpmn:sequenceFlow id="Flow4" sourceRef="Valid" targetRef="Choose" name="Да"/>
+    <bpmn:sequenceFlow id="Flow5" sourceRef="Valid" targetRef="Reject" name="Нет"/>
+    <bpmn:sequenceFlow id="Flow6" sourceRef="Reject" targetRef="Scan" name="Повторить сканирование"/>
+    <bpmn:sequenceFlow id="Flow7" sourceRef="Choose" targetRef="Save"/>
+    <bpmn:sequenceFlow id="Flow8" sourceRef="Save" targetRef="Final"/>
+    <bpmn:sequenceFlow id="Flow9" sourceRef="Final" targetRef="Scan" name="Нет · следующая точка"/>
+    <bpmn:sequenceFlow id="Flow10" sourceRef="Final" targetRef="Finish" name="Да"/>
+    <bpmn:sequenceFlow id="Flow11" sourceRef="Finish" targetRef="End"/>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram">
+    <bpmndi:BPMNPlane id="Plane" bpmnElement="Collaboration">
+      <bpmndi:BPMNShape id="DI_Participant" bpmnElement="Participant" isHorizontal="true"><dc:Bounds x="35" y="101" width="1325" height="480"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="DI_Lane0" bpmnElement="Lane0" isHorizontal="true"><dc:Bounds x="65" y="101" width="1295" height="222"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="DI_Lane1" bpmnElement="Lane1" isHorizontal="true"><dc:Bounds x="65" y="323" width="1295" height="258"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="DI_Start" bpmnElement="Start" ><dc:Bounds x="120" y="195" width="34" height="34"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="DI_Begin" bpmnElement="Begin" ><dc:Bounds x="175" y="183" width="146" height="58"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="DI_Scan" bpmnElement="Scan" ><dc:Bounds x="379" y="183" width="156" height="58"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="DI_Choose" bpmnElement="Choose" ><dc:Bounds x="672" y="183" width="180" height="58"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="DI_Validate" bpmnElement="Validate" ><dc:Bounds x="379" y="375" width="156" height="59"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="DI_Valid" bpmnElement="Valid" isMarkerVisible="true"><dc:Bounds x="570" y="380" width="48" height="48"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="DI_Reject" bpmnElement="Reject" ><dc:Bounds x="509" y="486" width="170" height="57"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="DI_Save" bpmnElement="Save" ><dc:Bounds x="672" y="375" width="180" height="59"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="DI_Final" bpmnElement="Final" isMarkerVisible="true"><dc:Bounds x="899" y="380" width="48" height="48"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="DI_Finish" bpmnElement="Finish" ><dc:Bounds x="1010" y="375" width="193" height="59"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="DI_End" bpmnElement="End" ><dc:Bounds x="1263" y="387" width="34" height="34"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="DI_Flow0" bpmnElement="Flow0"><di:waypoint x="154" y="212"/><di:waypoint x="175" y="212"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DI_Flow1" bpmnElement="Flow1"><di:waypoint x="321" y="212"/><di:waypoint x="379" y="212"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DI_Flow2" bpmnElement="Flow2"><di:waypoint x="456" y="241"/><di:waypoint x="456" y="375"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DI_Flow3" bpmnElement="Flow3"><di:waypoint x="535" y="404"/><di:waypoint x="570" y="404"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DI_Flow4" bpmnElement="Flow4"><di:waypoint x="594" y="380"/><di:waypoint x="594" y="255"/><di:waypoint x="762" y="255"/><di:waypoint x="762" y="241"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DI_Flow5" bpmnElement="Flow5"><di:waypoint x="594" y="428"/><di:waypoint x="594" y="486"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DI_Flow6" bpmnElement="Flow6"><di:waypoint x="509" y="514"/><di:waypoint x="345" y="514"/><di:waypoint x="345" y="231"/><di:waypoint x="379" y="231"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DI_Flow7" bpmnElement="Flow7"><di:waypoint x="791" y="241"/><di:waypoint x="791" y="375"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DI_Flow8" bpmnElement="Flow8"><di:waypoint x="852" y="404"/><di:waypoint x="899" y="404"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DI_Flow9" bpmnElement="Flow9"><di:waypoint x="923" y="380"/><di:waypoint x="923" y="133"/><di:waypoint x="456" y="133"/><di:waypoint x="456" y="183"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DI_Flow10" bpmnElement="Flow10"><di:waypoint x="947" y="404"/><di:waypoint x="1010" y="404"/></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DI_Flow11" bpmnElement="Flow11"><di:waypoint x="1203" y="404"/><di:waypoint x="1263" y="404"/></bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

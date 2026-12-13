@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="565" viewBox="0 0 1240 565" role="img"><title>IDEF0 A0 · Декомпозиция квеста</title><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4L0 8z" fill="#466550"/></marker></defs><rect width="100%" height="100%" fill="#fafaf3"/>
+<text x="38" y="42" text-anchor="start" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#19362a"><tspan x="38" dy="0">IDEF0 A0 · Декомпозиция квеста</tspan></text>
+<text x="38" y="69" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#19362a"><tspan x="38" dy="0">Состав функций, управляющие правила и результаты преобразования</tspan></text>
+<rect x="214" y="157" width="200" height="76" rx="0" fill="#e2eccf" stroke="#467057" stroke-width="1.5"/>
+<text x="314" y="190.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="500" fill="#19362a"><tspan x="314" dy="0">Подготовить маршрут</tspan><tspan x="314" dy="19">A1</tspan></text>
+<rect x="566" y="245" width="200" height="76" rx="0" fill="#e2eccf" stroke="#467057" stroke-width="1.5"/>
+<text x="666" y="278.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="500" fill="#19362a"><tspan x="666" dy="0">Учесть прохождение</tspan><tspan x="666" dy="19">A2</tspan></text>
+<rect x="891" y="356" width="200" height="76" rx="0" fill="#e2eccf" stroke="#467057" stroke-width="1.5"/>
+<text x="991" y="389.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="500" fill="#19362a"><tspan x="991" dy="0">Сформировать рейтинг</tspan><tspan x="991" dy="19">A3</tspan></text>
+<path d="M38 195H214" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="121" y="181" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a"><tspan x="121" dy="0">Параметры маршрута</tspan></text>
+<path d="M314 111V157" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="314" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a"><tspan x="314" dy="0">Шаблон задания</tspan></text>
+<path d="M414 194H1178" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="960" y="181" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a"><tspan x="960" dy="0">Маршрут и QR-карточки</tspan></text>
+<path d="M465 194V261H566" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="502" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a"><tspan x="502" dy="0">Модель маршрута</tspan></text>
+<path d="M154 302H566" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="350" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a"><tspan x="350" dy="0">Команда, коды и ответы</tspan></text>
+<path d="M668 204V245" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="668" y="189" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a"><tspan x="668" dy="0">Порядок и начисление</tspan></text>
+<path d="M766 267H1178" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="960" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a"><tspan x="960" dy="0">Прогресс и результат</tspan></text>
+<path d="M766 311H826V393H891" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="827" y="352" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a"><tspan x="827" dy="0">Итоги</tspan></text>
+<path d="M991 312V356" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="991" y="297" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a"><tspan x="991" dy="0">Баллы и время</tspan></text>
+<path d="M1091 394H1200" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="1150" y="381" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a"><tspan x="1150" dy="0">Рейтинг</tspan></text>
+<path d="M314 303V233" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="314" y="325" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a"><tspan x="314" dy="0">Организатор / Admin</tspan></text>
+<path d="M668 395V321" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="668" y="418" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a"><tspan x="668" dy="0">Капитан / React / DRF</tspan></text>
+<path d="M991 486V432" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="991" y="508" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a"><tspan x="991" dy="0">Django ORM</tspan></text>
+</svg>

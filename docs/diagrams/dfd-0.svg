@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="435" viewBox="0 0 1180 435" role="img"><title>DFD-0 · Контекст квеста</title><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4L0 8z" fill="#466550"/></marker></defs><rect width="100%" height="100%" fill="#fafaf3"/>
+<text x="38" y="42" text-anchor="start" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#19362a"><tspan x="38" dy="0">DFD-0 · Контекст квеста</tspan></text>
+<text x="38" y="69" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#19362a"><tspan x="38" dy="0">Внешние сущности и данные, которыми они обмениваются с системой</tspan></text>
+<rect x="38" y="194" width="163" height="72" rx="0" fill="#f0f1e2" stroke="#467057" stroke-width="1.5"/>
+<text x="119.5" y="225.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="500" fill="#19362a"><tspan x="119.5" dy="0">Капитан /</tspan><tspan x="119.5" dy="19">посетитель</tspan></text>
+<rect x="450" y="190" width="269" height="82" rx="35" fill="#dce9c7" stroke="#467057" stroke-width="1.5"/>
+<text x="584.5" y="236" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="500" fill="#19362a"><tspan x="584.5" dy="0">0 · АгроСлед</tspan></text>
+<rect x="975" y="194" width="167" height="72" rx="0" fill="#f0f1e2" stroke="#467057" stroke-width="1.5"/>
+<text x="1058.5" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="500" fill="#19362a"><tspan x="1058.5" dy="0">Организатор</tspan></text>
+<path d="M201 211H450" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="331" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a"><tspan x="331" dy="0">Сессия, запросы,</tspan><tspan x="331" dy="18">старт, QR, ответ</tspan></text>
+<path d="M450 250H201" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="331" y="282" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a"><tspan x="331" dy="0">Сессия, маршрут, прогресс,</tspan><tspan x="331" dy="18">итог и рейтинг</tspan></text>
+<path d="M975 210H719" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="846" y="161" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a"><tspan x="846" dy="0">Правки каталога,</tspan><tspan x="846" dy="18">запрос карточки и журнала</tspan></text>
+<path d="M719 250H975" fill="none" stroke="#466550" stroke-width="1.65" marker-end="url(#arrow)"/>
+<text x="846" y="283" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#19362a"><tspan x="846" dy="0">Каталог, QR-карточка,</tspan><tspan x="846" dy="18">журнал результатов</tspan></text>
+</svg>
